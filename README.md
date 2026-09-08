@@ -54,7 +54,7 @@ These providers process data according to their own privacy policies.
 
 ## Children's Privacy
 
-Tile Explorer is intended for a general audience.
+Tile cruncher is intended for a general audience.
 
 We do not knowingly collect personally identifiable information from children.
 
