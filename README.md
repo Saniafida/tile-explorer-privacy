@@ -2,15 +2,15 @@
 
 **Last Updated:** July 10, 2026
 
-# Privacy Policy for Tile Explorer
+# Privacy Policy for Tile Cruncher
 
-Thank you for playing **Tile Explorer**.
+Thank you for playing **Tile Cruncher**.
 
 This Privacy Policy explains how information is collected, used, and protected when you use our game.
 
 ## Information We Collect
 
-Tile Explorer does not require users to create an account or provide personal information.
+Tile Cruncher does not require users to create an account or provide personal information.
 
 Depending on how you use the game, third-party services may automatically collect certain information, including:
 
@@ -25,7 +25,7 @@ Depending on how you use the game, third-party services may automatically collec
 
 ## Advertising
 
-Tile Explorer may display advertisements provided by third-party advertising partners such as **Google AdMob**.
+Tile Cruncher may display advertisements provided by third-party advertising partners such as **Google AdMob**.
 
 These advertising providers may collect and use certain device information to display relevant ads and measure advertising performance.
 
@@ -94,8 +94,8 @@ Any changes will be posted on this page, and the "Last Updated" date will be rev
 
 If you have any questions or concerns regarding this Privacy Policy, please contact us.
 
-**Email:** your-email@example.com
+**Email:** your-saniafida261@example.com
 
 ---
 
-© 2026 Tile Explorer. All rights reserved.
+© 2026 Tile Cruncher. All rights reserved.
