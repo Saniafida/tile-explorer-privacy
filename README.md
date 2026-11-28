@@ -94,7 +94,7 @@ Any changes will be posted on this page, and the "Last Updated" date will be rev
 
 If you have any questions or concerns regarding this Privacy Policy, please contact us.
 
-**Email:** your-saniafida261@example.com
+**Email:** saniafida261@gmail.com
 
 ---
 
